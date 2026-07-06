@@ -1,0 +1,7 @@
+build/
+*.gguf
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
+*.o *.a *.so
